@@ -1,0 +1,922 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#burger{
+    color: #000;
+}
+.navbar {
+    display: flex;
+}
+
+#logo {
+    margin-left: 30px;
+    width: 300px;
+}
+
+input {
+    width: 400px;
+    height: 50px;
+    border-radius: 9px;
+    background-color: rgb(249, 249, 250);
+    border: none;
+}
+
+a {
+    margin-left: 15px;
+    font-style: 20px;
+    font-weight: bold;
+}
+
+#uqi, #lich {
+    text-decoration: none;
+}
+
+#uqi {
+    color: #28a6f3;
+}
+
+#lich {
+    color: #e74e3c;
+}
+
+.content {
+    width: 100%;
+}
+
+.tepa {
+    display: flex;
+}
+
+#top {
+    display: inline;
+    font-size: 60px;
+    font-weight: 100;
+}
+
+#tuliq {
+    width: 120px;
+    background-color: #28a6f3;
+    border: none;
+    height: 35px;
+    margin-left: 700px;
+    margin-top: 25px;
+}
+
+.parent{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+
+.div1 {
+    width: 200px;
+    height: 280px;
+    -webkit-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    box-shadow: 0px 1px 10px 2px rgba(34, 60, 80, 0.2);
+    border-radius: 7px;
+}
+
+.card-header-1 {
+    width: 100%;
+    height: 45%;
+    background-color: rgb(200, 216, 239);
+    border: top right radius 7px;
+    border-top-left-radius: 7px;
+}
+
+#rasm-1 {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    transform: translate(45%, 12%);
+}
+
+.card-body-1 {
+    width: 100%;
+    height: 55%;
+}
+
+#ism-1 {
+    margin: 15px 0 8px;
+    height: 20px;
+    font-size: 16px;
+    text-align: center;
+}
+
+#kurs-1 {
+    line-height: 20px;
+    height: 60px;
+    overflow: hidden;
+    opacity: .5;
+    text-align: center;
+}
+
+#stars {
+    text-align: center;
+}
+
+svg {
+    color: gold;
+}
+.parent{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+.div2 {
+    width: 200px;
+    height: 280px;
+    -webkit-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    box-shadow: 0px 1px 10px 2px rgba(34, 60, 80, 0.2);
+    border-radius: 7px;
+}
+
+.card-header-2 {
+    width: 100%;
+    height: 45%;
+    background-color: rgb(200, 216, 239);
+    border: top right radius 7px;
+    border-top-left-radius: 7px;
+}
+
+#rasm-2 {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    transform: translate(45%, 12%);
+}
+
+.card-body-2 {
+    width: 100%;
+    height: 55%;
+}
+
+#ism-2 {
+    margin: 15px 0 8px;
+    height: 20px;
+    font-size: 16px;
+    text-align: center;
+}
+
+#kurs-2 {
+    line-height: 20px;
+    height: 60px;
+    overflow: hidden;
+    opacity: .5;
+    text-align: center;
+}
+
+#stars {
+    text-align: center;
+}
+
+svg {
+    color: gold;
+}
+.parent{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+.div3 {
+    width: 200px;
+    height: 280px;
+    -webkit-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    box-shadow: 0px 1px 10px 2px rgba(34, 60, 80, 0.2);
+    border-radius: 7px;
+}
+
+.card-header-3 {
+    width: 100%;
+    height: 45%;
+    background-color: rgb(200, 216, 239);
+    border: top right radius 7px;
+    border-top-left-radius: 7px;
+}
+
+#rasm-3 {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    transform: translate(45%, 12%);
+}
+
+.card-body-3 {
+    width: 100%;
+    height: 55%;
+}
+
+#ism-3 {
+    margin: 15px 0 8px;
+    height: 20px;
+    font-size: 16px;
+    text-align: center;
+}
+
+#kurs-3 {
+    line-height: 20px;
+    height: 60px;
+    overflow: hidden;
+    opacity: .5;
+    text-align: center;
+}
+
+#stars {
+    text-align: center;
+}
+
+svg {
+    color: gold;
+}
+.parent{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+.div4 {
+    width: 200px;
+    height: 280px;
+    -webkit-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    box-shadow: 0px 1px 10px 2px rgba(34, 60, 80, 0.2);
+    border-radius: 7px;
+}
+
+.card-header-4 {
+    width: 100%;
+    height: 45%;
+    background-color: rgb(200, 216, 239);
+    border: top right radius 7px;
+    border-top-left-radius: 7px;
+}
+
+#rasm-4 {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    transform: translate(45%, 12%);
+}
+
+.card-body-4 {
+    width: 100%;
+    height: 55%;
+}
+
+#ism-4 {
+    margin: 15px 0 8px;
+    height: 20px;
+    font-size: 16px;
+    text-align: center;
+}
+
+#kurs-4 {
+    line-height: 20px;
+    height: 60px;
+    overflow: hidden;
+    opacity: .5;
+    text-align: center;
+}
+
+#stars {
+    text-align: center;
+}
+
+svg {
+    color: gold;
+}
+.parent{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+.div5 {
+    width: 200px;
+    height: 280px;
+    -webkit-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    box-shadow: 0px 1px 10px 2px rgba(34, 60, 80, 0.2);
+    border-radius: 7px;
+}
+
+.card-header-5 {
+    width: 100%;
+    height: 45%;
+    background-color: rgb(200, 216, 239);
+    border: top right radius 7px;
+    border-top-left-radius: 7px;
+}
+
+#rasm-5 {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    transform: translate(45%, 12%);
+}
+
+.card-body-5{
+    width: 100%;
+    height: 55%;
+}
+
+#ism-5 {
+    margin: 15px 0 8px;
+    height: 20px;
+    font-size: 16px;
+    text-align: center;
+}
+
+#kurs-5 {
+    line-height: 20px;
+    height: 60px;
+    overflow: hidden;
+    opacity: .5;
+    text-align: center;
+}
+
+#stars {
+    text-align: center;
+}
+
+svg {
+    color: gold;
+}
+.parent{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+.div6 {
+    width: 200px;
+    height: 280px;
+    -webkit-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    box-shadow: 0px 1px 10px 2px rgba(34, 60, 80, 0.2);
+    border-radius: 7px;
+}
+
+.card-header-6 {
+    width: 100%;
+    height: 45%;
+    background-color: rgb(200, 216, 239);
+    border: top right radius 7px;
+    border-top-left-radius: 7px;
+}
+
+#rasm-6 {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    transform: translate(45%, 12%);
+}
+
+.card-body-6 {
+    width: 100%;
+    height: 55%;
+}
+
+#ism-6 {
+    margin: 15px 0 8px;
+    height: 20px;
+    font-size: 16px;
+    text-align: center;
+}
+
+#kurs-6 {
+    line-height: 20px;
+    height: 60px;
+    overflow: hidden;
+    opacity: .5;
+    text-align: center;
+}
+
+#stars {
+    text-align: center;
+}
+
+svg {
+    color: gold;
+}
+.parent{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+.div7 {
+    width: 200px;
+    height: 280px;
+    -webkit-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    box-shadow: 0px 1px 10px 2px rgba(34, 60, 80, 0.2);
+    border-radius: 7px;
+}
+
+.card-header-7 {
+    width: 100%;
+    height: 45%;
+    background-color: rgb(200, 216, 239);
+    border: top right radius 7px;
+    border-top-left-radius: 7px;
+}
+
+#rasm-7 {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    transform: translate(45%, 12%);
+}
+
+.card-body-7 {
+    width: 100%;
+    height: 55%;
+}
+
+#ism-7 {
+    margin: 15px 0 8px;
+    height: 20px;
+    font-size: 16px;
+    text-align: center;
+}
+
+#kurs-7 {
+    line-height: 20px;
+    height: 60px;
+    overflow: hidden;
+    opacity: .5;
+    text-align: center;
+}
+
+#stars {
+    text-align: center;
+}
+
+svg {
+    color: gold;
+}
+.parent{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+.div8 {
+    width: 200px;
+    height: 280px;
+    -webkit-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    box-shadow: 0px 1px 10px 2px rgba(34, 60, 80, 0.2);
+    border-radius: 7px;
+}
+
+.card-header-8 {
+    width: 100%;
+    height: 45%;
+    background-color: rgb(200, 216, 239);
+    border: top right radius 7px;
+    border-top-left-radius: 7px;
+}
+
+#rasm-8 {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    transform: translate(45%, 12%);
+}
+
+.card-body-8 {
+    width: 100%;
+    height: 55%;
+}
+
+#ism-8 {
+    margin: 15px 0 8px;
+    height: 20px;
+    font-size: 16px;
+    text-align: center;
+}
+
+#kurs-8 {
+    line-height: 20px;
+    height: 60px;
+    overflow: hidden;
+    opacity: .5;
+    text-align: center;
+}
+
+#stars {
+    text-align: center;
+}
+
+svg {
+    color: gold;
+}
+.parent{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+.div9 {
+    width: 200px;
+    height: 280px;
+    -webkit-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    box-shadow: 0px 1px 10px 2px rgba(34, 60, 80, 0.2);
+    border-radius: 7px;
+}
+
+.card-header-9 {
+    width: 100%;
+    height: 45%;
+    background-color: rgb(200, 216, 239);
+    border: top right radius 7px;
+    border-top-left-radius: 7px;
+}
+
+#rasm-9 {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    transform: translate(45%, 12%);
+}
+
+.card-body-9 {
+    width: 100%;
+    height: 55%;
+}
+
+#ism-9 {
+    margin: 15px 0 8px;
+    height: 20px;
+    font-size: 16px;
+    text-align: center;
+}
+
+#kurs-9 {
+    line-height: 20px;
+    height: 60px;
+    overflow: hidden;
+    opacity: .5;
+    text-align: center;
+}
+
+#stars {
+    text-align: center;
+}
+
+svg {
+    color: gold;
+}
+.parent{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+.div10 {
+    width: 200px;
+    height: 280px;
+    -webkit-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    box-shadow: 0px 1px 10px 2px rgba(34, 60, 80, 0.2);
+    border-radius: 7px;
+}
+
+.card-header-10 {
+    width: 100%;
+    height: 45%;
+    background-color: rgb(200, 216, 239);
+    border: top right radius 7px;
+    border-top-left-radius: 7px;
+}
+
+#rasm-10 {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    transform: translate(45%, 12%);
+}
+
+.card-body-10 {
+    width: 100%;
+    height: 55%;
+}
+
+#ism-10 {
+    margin: 15px 0 8px;
+    height: 20px;
+    font-size: 16px;
+    text-align: center;
+}
+
+#kurs-10 {
+    line-height: 20px;
+    height: 60px;
+    overflow: hidden;
+    opacity: .5;
+    text-align: center;
+}
+
+#stars {
+    text-align: center;
+}
+
+svg {
+    color: gold;
+}
+.parent{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+.div11 {
+    width: 200px;
+    height: 280px;
+    -webkit-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    box-shadow: 0px 1px 10px 2px rgba(34, 60, 80, 0.2);
+    border-radius: 7px;
+}
+
+.card-header-11 {
+    width: 100%;
+    height: 45%;
+    background-color: rgb(200, 216, 239);
+    border: top right radius 7px;
+    border-top-left-radius: 7px;
+}
+
+#rasm-11 {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    transform: translate(45%, 12%);
+}
+
+.card-body-11 {
+    width: 100%;
+    height: 55%;
+}
+
+#ism-11 {
+    margin: 15px 0 8px;
+    height: 20px;
+    font-size: 16px;
+    text-align: center;
+}
+
+#kurs-11 {
+    line-height: 20px;
+    height: 60px;
+    overflow: hidden;
+    opacity: .5;
+    text-align: center;
+}
+
+#stars {
+    text-align: center;
+}
+
+svg {
+    color: gold;
+}
+.parent{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+.div12 {
+    width: 200px;
+    height: 280px;
+    -webkit-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    box-shadow: 0px 1px 10px 2px rgba(34, 60, 80, 0.2);
+    border-radius: 7px;
+}
+
+.card-header-12 {
+    width: 100%;
+    height: 45%;
+    background-color: rgb(200, 216, 239);
+    border: top right radius 7px;
+    border-top-left-radius: 7px;
+}
+
+#rasm-12 {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    transform: translate(45%, 12%);
+}
+
+.card-body-12 {
+    width: 100%;
+    height: 55%;
+}
+
+#ism-12 {
+    margin: 15px 0 8px;
+    height: 20px;
+    font-size: 16px;
+    text-align: center;
+}
+
+#kurs-12 {
+    line-height: 20px;
+    height: 60px;
+    overflow: hidden;
+    opacity: .5;
+    text-align: center;
+}
+
+#stars {
+    text-align: center;
+}
+
+svg {
+    color: gold;
+}
+.parent{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+.div13 {
+    width: 200px;
+    height: 280px;
+    -webkit-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    box-shadow: 0px 1px 10px 2px rgba(34, 60, 80, 0.2);
+    border-radius: 7px;
+}
+
+.card-header-13 {
+    width: 100%;
+    height: 45%;
+    background-color: rgb(200, 216, 239);
+    border: top right radius 7px;
+    border-top-left-radius: 7px;
+}
+
+#rasm-13 {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    transform: translate(45%, 12%);
+}
+
+.card-body-13 {
+    width: 100%;
+    height: 55%;
+}
+
+#ism-13 {
+    margin: 15px 0 8px;
+    height: 20px;
+    font-size: 16px;
+    text-align: center;
+}
+
+#kurs-13 {
+    line-height: 20px;
+    height: 60px;
+    overflow: hidden;
+    opacity: .5;
+    text-align: center;
+}
+
+#stars {
+    text-align: center;
+}
+
+svg {
+    color: gold;
+}
+.parent{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+.div14 {
+    width: 200px;
+    height: 280px;
+    -webkit-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    box-shadow: 0px 1px 10px 2px rgba(34, 60, 80, 0.2);
+    border-radius: 7px;
+}
+
+.card-header-14 {
+    width: 100%;
+    height: 45%;
+    background-color: rgb(200, 216, 239);
+    border: top right radius 7px;
+    border-top-left-radius: 7px;
+}
+
+#rasm-14 {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    transform: translate(45%, 12%);
+}
+
+.card-body-14 {
+    width: 100%;
+    height: 55%;
+}
+
+#ism-14 {
+    margin: 15px 0 8px;
+    height: 20px;
+    font-size: 16px;
+    text-align: center;
+}
+
+#kurs-14 {
+    line-height: 20px;
+    height: 60px;
+    overflow: hidden;
+    opacity: .5;
+    text-align: center;
+}
+
+#stars {
+    text-align: center;
+}
+
+svg {
+    color: gold;
+}
+.parent{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+.div15 {
+    width: 200px;
+    height: 280px;
+    -webkit-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 0px 1px 10px -2px rgba(34, 60, 80, 0.2);
+    box-shadow: 0px 1px 10px 2px rgba(34, 60, 80, 0.2);
+    border-radius: 7px;
+}
+
+.card-header-15 {
+    width: 100%;
+    height: 45%;
+    background-color: rgb(200, 216, 239);
+    border: top right radius 7px;
+    border-top-left-radius: 7px;
+}
+
+#rasm-15 {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    transform: translate(45%, 12%);
+}
+
+.card-body-15 {
+    width: 100%;
+    height: 55%;
+}
+
+#ism-15 {
+    margin: 15px 0 8px;
+    height: 20px;
+    font-size: 16px;
+    text-align: center;
+}
+
+#kurs-15 {
+    line-height: 20px;
+    height: 60px;
+    overflow: hidden;
+    opacity: .5;
+    text-align: center;
+}
+
+#stars {
+    text-align: center;
+}
+
+svg {
+    color: gold;
+}
